@@ -1,0 +1,35 @@
+@charset "UTF-8";
+.create-btn {
+    background: none;
+    border: 3px solid #2d6cdf;
+    color: #2d6cdf;
+    border-radius: 18px;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 6px 30px;
+    margin-right: 24px;
+    margin-left: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    outline: none;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(45,108,223,0.08);
+}
+
+.create-btn:hover {
+    background: #2d6cdf;
+    color: #fff;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: 18px;
+}
+
+.table-heading {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+}

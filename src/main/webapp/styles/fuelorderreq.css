@@ -1,0 +1,156 @@
+/* fuelorderreq.css - Styling for Fuel Order Requisition Table */
+
+/* Base Styles and Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+h2 {
+    color: #1976d2;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #1976d2;
+    position: relative;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0 2rem 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border: none;
+    background-color: white;
+}
+
+th {
+    background-color: #1976d2;
+    color: white;
+    font-weight: 500;
+    text-align: left;
+    padding: 15px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    border: none;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+    color: #555;
+    font-size: 0.9rem;
+    border-right: none;
+    border-left: none;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Button Styling */
+button {
+    cursor: pointer;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Update Button */
+a button, button[type="submit"]:not(.delete-btn) {
+    background-color: #4caf50;
+    color: white;
+    margin-right: 8px;
+}
+
+a button:hover, button[type="submit"]:not(.delete-btn):hover {
+    background-color: #1565c0;
+}
+
+/* Delete Button */
+.delete-btn {
+    background-color: #f44336 !important;
+    color: white !important;
+}
+
+.delete-btn:hover {
+    background-color: #e53935 !important;
+}
+
+/* Add New Request Button */
+form[action="FuelOrderReqHome.jsp"] button {
+    background-color: #4caf50;
+    color: white;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    border-radius: 4px;
+}
+
+form[action="FuelOrderReqHome.jsp"] button:hover {
+    background-color: #43a047;
+}
+
+/* Action Column Layout */
+td form, td a {
+    display: inline-block;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 992px) {
+    table {
+        width: 100%;
+        overflow-x: auto;
+        display: block;
+    }
+    
+    th, td {
+        min-width: 120px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    td, th {
+        padding: 12px;
+        font-size: 0.85rem;
+    }
+    
+    button {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+    }
+}

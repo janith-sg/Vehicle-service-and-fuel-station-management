@@ -1,0 +1,22 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Build folders
+build/
+target/
+bin/
+
+# Tomcat
+Servers/
+
+# Logs
+*.log
+
+# Compiled Java files
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db

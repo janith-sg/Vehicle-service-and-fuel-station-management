@@ -1,0 +1,132 @@
+/* Appointment Table Styles */
+.create-btn {
+    background: none;
+    border: 3px solid #2d6cdf;
+    color: #2d6cdf;
+    border-radius: 18px;
+    font-size: 1.5em;
+    font-weight: bold;
+    padding: 6px 30px;
+    margin-right: 24px;
+    margin-left: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    outline: none;
+    transition: background 0.2s, color 0.2s;
+    box-shadow: 0 2px 8px rgba(45,108,223,0.08);
+}
+
+.create-btn:hover {
+    background: #2d6cdf;
+    color: #fff;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    margin-top: 18px;
+}
+
+
+
+
+.content {
+    padding: 20px;
+}
+
+.content h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.content table {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.content th, .content td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.content th {
+    background-color: #4CAF50;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.content tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.content tr:hover {
+    background-color: #f1f1f1;
+}
+
+.content td {
+    color: #333;
+}
+
+.content td form {
+    display: inline-block;
+    margin-right: 8px;      /* Space between buttons */
+    vertical-align: middle;
+}
+
+.content td a {
+    text-decoration: none;
+}
+
+.content button {
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    gap:10px;
+}
+
+.content button:hover {
+    background-color: #0056b3;
+}
+
+.content form {
+    display: inline;
+}
+
+.content a button {
+    margin-right: 12px;
+}
+
+.content a button:hover {
+    background-color: #28a745;
+}
+
+.content form button:hover {
+    background-color: #dc3545;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .content table {
+        font-size: 14px;
+    }
+
+    .content th, .content td {
+        padding: 8px;
+    }
+}

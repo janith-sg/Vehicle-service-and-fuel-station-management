@@ -1,0 +1,218 @@
+/* servicetable.css - Premium styling for Service Table */
+
+/* Base Styles and Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f8fb;
+    color: #333;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+h2 {
+    color: #1e6cc7;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid #e0e8f5;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 80px;
+    height: 2px;
+    background-color: #1e6cc7;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: none;
+    background-color: white;
+}
+
+th {
+    background-color: #1e6cc7;
+    color: white;
+    font-weight: 500;
+    text-align: left;
+    padding: 16px;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    border: none;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e0e8f5;
+    color: #445668;
+    font-size: 0.95rem;
+    border-right: none;
+    border-left: none;
+    vertical-align: middle;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fbfe;
+}
+
+tr:hover {
+    background-color: #f0f7ff;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Button Styling */
+button {
+    cursor: pointer;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Update Button */
+a button {
+    background-color: #1e6cc7;
+    color: white;
+    margin-right: 8px;
+}
+
+a button:hover {
+    background-color: #1756a3;
+    box-shadow: 0 4px 8px rgba(30, 108, 199, 0.2);
+}
+
+/* Delete Button */
+form button[style] {
+    background-color: #f44336 !important;
+    color: white !important;
+}
+
+form button[style]:hover {
+    background-color: #d32f2f !important;
+    box-shadow: 0 4px 8px rgba(244, 67, 54, 0.2);
+}
+
+/* Add New Request Button */
+form[action="CustomerServiceReqHome.jsp"] button {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px 24px;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+form[action="CustomerServiceReqHome.jsp"] button:hover {
+    background-color: #388e3c;
+    box-shadow: 0 4px 8px rgba(76, 175, 80, 0.2);
+}
+
+/* Action Column Layout */
+td form, td a {
+    display: inline-block;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 992px) {
+    table {
+        width: 100%;
+        overflow-x: auto;
+        display: block;
+    }
+    
+    th, td {
+        min-width: 120px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    h2 {
+        font-size: 1.8rem;
+    }
+    
+    td, th {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+    
+    button {
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+}
+
+/* Animation Effects */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+table {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+button {
+    position: relative;
+    overflow: hidden;
+}
+
+button:after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 5px;
+    height: 5px;
+    background: rgba(255, 255, 255, 0.5);
+    opacity: 0;
+    border-radius: 100%;
+    transform: scale(1, 1) translate(-50%);
+    transform-origin: 50% 50%;
+}
+
+button:focus:not(:active)::after {
+    animation: ripple 1s ease-out;
+}
+
+@keyframes ripple {
+    0% {
+        transform: scale(0, 0);
+        opacity: 0.5;
+    }
+    20% {
+        transform: scale(25, 25);
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 0;
+        transform: scale(40, 40);
+    }
+}

@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+
+  <servlet>
+    <servlet-name>addServiceservlet</servlet-name>  <!-- Corrected name -->
+    <servlet-class>addvservice.addServiceservlet</servlet-class>
+  </servlet>
+
+
+ 
+  <servlet-mapping>
+    <servlet-name>addServiceservlet</servlet-name> <!-- Matching the servlet-name above -->
+    <url-pattern>/addServiceservlet</url-pattern> <!-- Correct path -->
+  </servlet-mapping>
+
+
+  <servlet>
+    <servlet-name>getsAllservlet</servlet-name>  <!-- Corrected name -->
+    <servlet-class>addvservice.serviceGetallservlet</servlet-class>
+  </servlet>
+
+ 
+  <servlet-mapping>
+    <servlet-name>getsAllservlet</servlet-name> <!-- Matching the servlet-name above -->
+    <url-pattern>/serviceGetallservlet</url-pattern> <!-- Correct path -->
+  </servlet-mapping>
+  
+  <servlet>
+    <servlet-name>updateSeviceservlet</servlet-name>  <!-- Corrected name -->
+    <servlet-class>serviceupdate.updateServiceservlet</servlet-class>
+  </servlet>
+
+ 
+  <servlet-mapping>
+    <servlet-name>updateServiceservlet</servlet-name> <!-- Matching the servlet-name above -->
+    <url-pattern>/updateServiceservlet</url-pattern> <!-- Correct path -->
+  </servlet-mapping>
+  
+    
+ <servlet>
+  <servlet-name>deleteServiceservlet</servlet-name>
+  <servlet-class>addvservice.deleteServiceservlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>deleteServiceservlet</servlet-name>
+  <url-pattern>/deleteServiceservlet</url-pattern>
+</servlet-mapping>
+
+
+
+
+
+ <servlet>
+    <servlet-name>addFuelservlet</servlet-name>  <!-- Corrected name -->
+    <servlet-class>addfuel.insertFuelservlet</servlet-class>
+  </servlet>
+
+ 
+  <servlet-mapping>
+    <servlet-name>addFuelservlet</servlet-name> <!-- Matching the servlet-name above -->
+    <url-pattern>/insertFuelservlet</url-pattern> <!-- Correct path -->
+  </servlet-mapping>
+
+ <servlet>
+    <servlet-name>getAllfuelservlet</servlet-name>  <!-- Corrected name -->
+    <servlet-class>addfuel.fuelGetallservlet</servlet-class>
+  </servlet>
+
+ 
+  <servlet-mapping>
+    <servlet-name>getAllfuelservlet</servlet-name> <!-- Matching the servlet-name above -->
+    <url-pattern>/fuelGetallservlet</url-pattern> <!-- Correct path -->
+  </servlet-mapping>
+  
+  
+  <servlet>
+    <servlet-name>updateFuelservlet</servlet-name>  <!-- Corrected name -->
+    <servlet-class>fuelupdate.updateFuelservlet</servlet-class>
+  </servlet>
+
+ 
+  <servlet-mapping>
+    <servlet-name>updateFuelservlet</servlet-name> <!-- Matching the servlet-name above -->
+    <url-pattern>/updateFuelservlet</url-pattern> <!-- Correct path -->
+  </servlet-mapping>
+  
+<servlet>
+  <servlet-name>deleteFuelservlet</servlet-name>
+  <servlet-class>addfuel.deleteFuelservlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>deleteFuelservlet</servlet-name>
+  <url-pattern>/deleteFuelservlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>PublicFuelListServlet</servlet-name>
+    <servlet-class>addfuel.PublicFuelListServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>PublicFuelListServlet</servlet-name>
+    <url-pattern>/publicFuelList</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>PublicServiceListServlet</servlet-name>
+    <servlet-class>addfuel.PublicServiceListServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>PublicServiceListServlet</servlet-name>
+    <url-pattern>/PublicServiceList</url-pattern>
+</servlet-mapping>
+
+<!-- user system -->
+
+<servlet>
+    <servlet-name>userInsertServlet</servlet-name>
+    <servlet-class>user.userInsertServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>userInsertServlet</servlet-name>
+    <url-pattern>/userInsertServlet</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+    <servlet-name>LoginServlet</servlet-name>  
+    <servlet-class>user.LoginServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name> 
+    <url-pattern>/LoginServlet</url-pattern> 
+  </servlet-mapping>
+  
+  <!-- profile -->
+  
+  <servlet>
+    <servlet-name>ProfileServlet</servlet-name>  
+    <servlet-class>user.ProfileServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>ProfileServlet</servlet-name> 
+    <url-pattern>ProfileServlet</url-pattern> 
+  </servlet-mapping>
+  
+  
+   <servlet>
+    <servlet-name>UpdateProfileServlet</servlet-name>  
+    <servlet-class>user.UpdateProfileServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>UpdateProfileServlet</servlet-name> 
+    <url-pattern>UpdateProfileServlet</url-pattern> 
+  </servlet-mapping>
+  
+  
+  
+  <!-- customer -->
+  
+   <servlet>
+     	<servlet-name>CustomerServiceReqInsertServlet</servlet-name>
+     	<servlet-class>CustomerServiceReq.CustomerServiceReqInsertServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>CustomerServiceReqInsertServlet</servlet-name>
+     	<url-pattern>/CustomerServiceReqInsertServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>CustomerServiceReqGetAllServlet</servlet-name>
+     	<servlet-class>CustomerServiceReq.CustomerServiceReqGetAllServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>CustomerServiceReqGetAllServlet</servlet-name>
+     	<url-pattern>/CustomerServiceReqGetAllServlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>CustomerServiceReqUpdateServlet</servlet-name>
+     	<servlet-class>CustomerServiceReq.CustomerServiceReqUpdateServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>CustomerServiceReqUpdateServlet</servlet-name>
+     	<url-pattern>/CustomerServiceReqUpdateServlet</url-pattern>
+     </servlet-mapping>
+     
+               <servlet>
+     	<servlet-name>CustomerServiceReqDeleteServlet</servlet-name>
+     	<servlet-class>CustomerServiceReq.CustomerServiceReqDeleteServlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>CustomerServiceReqDeleteServlet</servlet-name>
+     	<url-pattern>/CustomerServiceReqDeleteServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+       <servlet>
+     	<servlet-name>FuelOrderReqInsertServlet</servlet-name>
+     	<servlet-class>FuelOrderReq.FuelOrderReqInsertServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>FuelOrderReqInsertServlet</servlet-name>
+     	<url-pattern>/FuelOrderReqInsertServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     <!-- FuelAttendent -->
+     
+     <servlet>
+     	<servlet-name>FuelOrderReqGetAllServlet</servlet-name>
+     	<servlet-class>FuelOrderReq.FuelOrderReqGetAllServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>FuelOrderReqGetAllServlet</servlet-name>
+     	<url-pattern>/FuelOrderReqGetAllServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     
+     <servlet>
+     	<servlet-name>FuelOrderReqUpdateServlet</servlet-name>
+     	<servlet-class>FuelOrderReq.FuelOrderReqUpdateServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>FuelOrderReqUpdateServlet</servlet-name>
+     	<url-pattern>/FuelOrderReqUpdateServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+          <servlet>
+     	<servlet-name>FuelOrderReqDeleteServlet</servlet-name>
+     	<servlet-class>FuelOrderReq.FuelOrderReqDeleteServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>FuelOrderReqDeleteServlet</servlet-name>
+     	<url-pattern>/FuelOrderReqDeleteServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     
+     
+     <servlet>
+     	<servlet-name>insert_order_servlet</servlet-name>
+     	<servlet-class>vehicleservicecenter.insert_order_servlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>insert_order_servlet</servlet-name>
+     	<url-pattern>/insert_oder_servlet</url-pattern>
+     </servlet-mapping>
+
+	<servlet>
+     	<servlet-name>view_order_servlet</servlet-name>
+     	<servlet-class>vehicleservicecenter.view_order_servlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>view_order_servlet</servlet-name>
+     	<url-pattern>/getAll_servlet</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+     	<servlet-name>update_order_servlet</servlet-name>
+     	<servlet-class>vehicleservicecenter.update_order_servlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>update_order_servlet</servlet-name>
+     	<url-pattern>/update_order_servlet</url-pattern>
+     </servlet-mapping>
+
+	<servlet>
+     	<servlet-name>delete_order_servlet</servlet-name>
+     	<servlet-class>vehicleservicecenter.delete_order_servlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>delete_order_servlet</servlet-name>
+     	<url-pattern>/delete_order_servlet</url-pattern>
+     </servlet-mapping>
+
+	<servlet>
+     	<servlet-name>C_view_order_servlet</servlet-name>
+     	<servlet-class>vehicleservicecenter.C_view_order_servlet</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     	<servlet-name>C_view_order_servlet</servlet-name>
+     	<url-pattern>/C_getAll_servlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     
+     
+       <servlet>
+     	<servlet-name>insertappServlet </servlet-name>
+     	<servlet-class>service.insertappServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>insertappServlet</servlet-name>
+     	<url-pattern>/insertappServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+     
+     <servlet>
+     	<servlet-name>getAllappointment </servlet-name>
+     	<servlet-class>service.getAllappointment</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>getAllappointment</servlet-name>
+     	<url-pattern>/getAllappointment</url-pattern>
+     </servlet-mapping>
+     
+      
+       <servlet>
+     	<servlet-name>updateappServlet</servlet-name>
+     	<servlet-class>service.updateappServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>updateappServlet</servlet-name>
+     	<url-pattern>/updateappServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+        <servlet>
+     	<servlet-name>deleteappServlet</servlet-name>
+     	<servlet-class>service.deleteappServlet</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>deleteappServlet</servlet-name>
+     	<url-pattern>/deleteappServlet</url-pattern>
+     </servlet-mapping>
+     
+     
+         <servlet>
+     	<servlet-name>ViewAppointment</servlet-name>
+     	<servlet-class>service.ViewAppointment</servlet-class>
+     </servlet>
+     <servlet-mapping>
+     	<servlet-name>ViewAppointment</servlet-name>
+     	<url-pattern>/viewAppointment</url-pattern>
+     </servlet-mapping>
+    
+     
+</web-app>

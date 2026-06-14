@@ -1,0 +1,160 @@
+@charset "UTF-8";
+/* updateservice.css - Styling for Update Service Request Form */
+
+/* Base Styles and Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 30px;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+h2 {
+    color: #1976d2;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #1976d2;
+    position: relative;
+}
+
+/* Form Styling */
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 12px;
+    vertical-align: top;
+}
+
+td:first-child {
+    width: 40%;
+    font-weight: 500;
+    color: #555;
+}
+
+/* Input Fields Styling */
+input[type="text"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    transition: border-color 0.3s;
+}
+
+/* Readonly field styling */
+input[readonly] {
+    background-color: #f9f9f9;
+    color: #777;
+    cursor: not-allowed;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input[type="text"]:focus:not([readonly]),
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #1976d2;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.1);
+}
+
+/* Submit Button Styling */
+input[type="submit"] {
+    background-color: #1976d2;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background-color: #1565c0;
+}
+
+/* Placeholder Text */
+::placeholder {
+    color: #aaa;
+    opacity: 1;
+}
+
+/* Required Field Indicator */
+input:required:not([readonly]), 
+select:required {
+    background-image: radial-gradient(#f44336 15%, transparent 16%);
+    background-size: 1em 1em;
+    background-position: top right;
+    background-repeat: no-repeat;
+}
+
+/* Error State */
+input:invalid {
+    border-color: #f44336;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+    
+    form {
+        padding: 20px;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    table, tr, td {
+        display: block;
+    }
+    
+    td {
+        padding: 8px 0;
+    }
+    
+    td:first-child {
+        width: 100%;
+        margin-bottom: 0;
+    }
+    
+    input[type="submit"] {
+        margin-top: 20px;
+    }
+}
